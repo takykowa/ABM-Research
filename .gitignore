@@ -1,0 +1,35 @@
+# Environment — never commit API keys
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Generated output — too large, user-specific
+output/pdfs/*.pdf
+scoring_widget/accounts_data.json
+ICP Scoring & PDF Briefs/scoring_widget/accounts_data.json
+ICP Scoring & PDF Briefs/output/pdfs/*.pdf
+ICP Scoring & PDF Briefs/scoring_widget/contacts_cache.json
+
+# Internal strategy & working docs — not part of the tool
+Strategy docs/
+Working docs/
+Process docs/
+
+# Claude Code internal settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

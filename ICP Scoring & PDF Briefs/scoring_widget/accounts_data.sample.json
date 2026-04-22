@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Technical University of Example (HOT)",
+    "region": "DACH region",
+    "partner_alignment": "Canvas official partnership",
+    "focus": "Active digital transformation initiative — new CIO appointed 2024 with mandate to modernize LMS and SIS infrastructure across all faculties.",
+    "comment": "",
+    "domain": "example-university.de",
+    "total": 87,
+    "technographic": 30,
+    "firmographic": 20,
+    "pain_points": 10,
+    "psychographic": 12,
+    "timing": 15,
+    "engagement_priority": 10,
+    "tier": "🔴 Hot",
+    "urgency": "High — engage this week",
+    "tags": [
+      "Canvas ecosystem member",
+      "Fragmented EdTech / data silos",
+      "Manual scheduling",
+      "10k+ exam capacity need",
+      "Constructor fit: Tech · Knowledge",
+      "NIS2 · BSI exposure",
+      "Academic-enterprise bridge mindset",
+      "👤 Leadership change detected"
+    ],
+    "hooks": [
+      "With a new CIO driving the university's digital initiative, there's a clear mandate to modernize. We've helped similar European technical universities accelerate their LMS and IT service management modernization under new digital leadership.",
+      "Universities flagged in digital maturity reports are under pressure to close gaps versus peers — fragmented LMS and SIS tools for exam management likely creates friction points your new CIO will be eager to resolve before the next academic cycle.",
+      "A new CIO appointment with an edtech procurement mandate is a textbook 90-day window for vendor evaluation — the university is almost certainly in active discovery for solutions right now."
+    ],
+    "contacts": [
+      {
+        "name": "Dr. Anna Müller (Vice President for Digital Transformation)",
+        "title": "Vice President for Digital Transformation",
+        "linkedin_url": "",
+        "email": "",
+        "source": "airtable"
+      }
+    ],
+    "next_action": "Send personalised outreach referencing new CIO appointment"
+  },
+  {
+    "name": "National Research University (WARM)",
+    "region": "DACH region",
+    "partner_alignment": "Canvas official partnership",
+    "focus": "Scaling digital exam infrastructure to support 40,000+ simultaneous exams; evaluating integrated SIS platforms.",
+    "comment": "",
+    "domain": "nru-example.edu",
+    "total": 80,
+    "technographic": 25,
+    "firmographic": 20,
+    "pain_points": 10,
+    "psychographic": 12,
+    "timing": 8,
+    "engagement_priority": 10,
+    "tier": "🟠 Warm",
+    "urgency": "Medium — engage this month",
+    "tags": [
+      "Canvas ecosystem member",
+      "Fragmented EdTech / data silos",
+      "10k+ exam capacity need",
+      "Constructor fit: Tech · Knowledge · Capital",
+      "NIS2 exposure",
+      "Academic-enterprise bridge mindset",
+      "Innovation Factory appetite",
+      "🎤 Conference participation signal"
+    ],
+    "hooks": [
+      "You're running one of the largest digital exam operations in the region — when your current stack hits capacity, the bottleneck shows up as IT overhead, not a feature request. We've built exactly for that scale.",
+      "The gap between your SIS and LMS is where personalisation at scale breaks down. Constructor's unified platform closes it without a rip-and-replace.",
+      "Your team presenting at the upcoming EdTech Summit signals active investment in this space — would be worth a 20-min conversation around what others at that scale are solving."
+    ],
+    "contacts": [
+      {
+        "name": "Prof. Thomas Weber (Chief Information Officer)",
+        "title": "Chief Information Officer",
+        "linkedin_url": "https://linkedin.com/in/example-profile",
+        "email": "",
+        "source": "airtable"
+      }
+    ],
+    "next_action": "Connect via EdTech Summit — reach out pre-event"
+  },
+  {
+    "name": "Business School of Innovation (WARM)",
+    "region": "DACH region",
+    "partner_alignment": "Existing academic partner",
+    "focus": "Executive education expansion and commercialisation; launching digital twin of campus for hybrid learning.",
+    "comment": "",
+    "domain": "bsi-example.edu",
+    "total": 67,
+    "technographic": 25,
+    "firmographic": 10,
+    "pain_points": 10,
+    "psychographic": 12,
+    "timing": 0,
+    "engagement_priority": 7,
+    "tier": "🟠 Warm",
+    "urgency": "Medium — engage this month",
+    "tags": [
+      "Canvas ecosystem member",
+      "Fragmented EdTech / data silos",
+      "Constructor fit: Tech · Knowledge · Capital",
+      "Academic-enterprise bridge mindset",
+      "Innovation Factory appetite"
+    ],
+    "hooks": [
+      "Your push into executive education creates a two-speed problem — enterprise clients expect a seamless digital experience your current academic stack wasn't designed for. Constructor bridges exactly that gap.",
+      "A digital campus initiative without a unified SIS creates data silos from day one. Worth a conversation before the architecture is locked.",
+      "Executive education revenue depends on speed to launch new programmes — the schools winning in this space are those that reduced programme setup from weeks to days."
+    ],
+    "contacts": [],
+    "next_action": "Identify VP Executive Education — warm intro via Canvas partner network"
+  },
+  {
+    "name": "Polytechnic Institute Central (NURTURE)",
+    "region": "CEE",
+    "partner_alignment": "Canvas official partnership",
+    "focus": "Modernising legacy student information systems; exploring EU-funded digitalisation grants.",
+    "comment": "",
+    "domain": "poly-central-example.edu",
+    "total": 52,
+    "technographic": 15,
+    "firmographic": 10,
+    "pain_points": 10,
+    "psychographic": 12,
+    "timing": 0,
+    "engagement_priority": 5,
+    "tier": "🟡 Nurture",
+    "urgency": "Low — add to nurture sequence",
+    "tags": [
+      "Canvas ecosystem member",
+      "Fragmented EdTech / data silos",
+      "Constructor fit: Tech · Knowledge",
+      "Academic-enterprise bridge mindset"
+    ],
+    "hooks": [
+      "EU digitalisation grants are unlocking SIS modernisation budgets across CEE — institutions that move first capture the best implementation windows.",
+      "Your Canvas footprint is the foundation. The next step is connecting it to a unified SIS so exam data, timetabling, and student records talk to each other.",
+      "We're seeing strong traction in CEE among Canvas partners looking to close the gap between LMS and student administration — worth staying in touch as your grant timeline crystallises."
+    ],
+    "contacts": [],
+    "next_action": "Add to CEE newsletter sequence — follow up Q3 when EU grant cycle opens"
+  },
+  {
+    "name": "Global Certification Body (MONITOR)",
+    "region": "Global/Certification",
+    "partner_alignment": "",
+    "focus": "High-volume professional certification delivery across 180+ countries; not a traditional LMS buyer.",
+    "comment": "Certification body — different buyer profile, longer sales cycle",
+    "domain": "gcb-example.org",
+    "total": 35,
+    "technographic": 15,
+    "firmographic": 10,
+    "pain_points": 5,
+    "psychographic": 0,
+    "timing": 0,
+    "engagement_priority": 4,
+    "tier": "⚪ Monitor",
+    "urgency": "Monitor — revisit in 90d",
+    "tags": [
+      "Canvas ecosystem member",
+      "10k+ exam capacity need"
+    ],
+    "hooks": [],
+    "contacts": [],
+    "next_action": "Monitor for RFP signals — not active pipeline"
+  }
+]

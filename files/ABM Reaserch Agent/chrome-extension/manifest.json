@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ABM Research Agent",
+  "version": "1.0",
+  "description": "Project tracker for ABM Research Agent",
+  "permissions": ["storage", "sidePanel"],
+  "action": {
+    "default_title": "ABM Research Agent",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,16 @@
+# Core
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# ICP Scoring & PDF Briefs module
+pandas>=2.0.0
+jinja2>=3.1.0
+xhtml2pdf>=0.2.11
+rich>=13.0.0
+
+# Research Agent — voice input (optional, only needed for --voice mode)
+# openai-whisper>=20231117
+# sounddevice>=0.4.6
+# scipy>=1.11.0
+# numpy>=1.24.0

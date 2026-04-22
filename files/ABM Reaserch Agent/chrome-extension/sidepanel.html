@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABM Research Agent</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="header">
+      <div class="header-top">
+        <div class="logo">
+          <span class="logo-icon">◈</span>
+          <span class="logo-text">ABM Research Agent</span>
+        </div>
+        <button class="btn-reset" id="btnReset" title="Сбросить всё">↺</button>
+      </div>
+      <div class="overall-progress">
+        <div class="progress-label">
+          <span>Общий прогресс</span>
+          <span id="overallPercent">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="overallFill"></div>
+        </div>
+        <div class="progress-counts">
+          <span id="overallCounts">0 / 0 задач</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="sections" id="sections"></div>
+
+  </div>
+
+  <script src="tasks.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
